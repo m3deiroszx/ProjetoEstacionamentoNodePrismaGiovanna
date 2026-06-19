@@ -1,0 +1,22 @@
+veiculos
+{
+  "placa": "ABC1234",
+  "modelo": "Onix",
+  "cor": "Branco",
+  "tipo": "carro"
+}
+
+vagas
+{
+  "numero": "A2",
+  "tipo": "moto"
+}
+
+registrar entrada
+{
+  "placa": "ABC1234",
+  "modelo": "Onix",
+  "cor": "Branco",
+  "tipo": "carro",
+  "vagaId": 1
+}
